@@ -1,0 +1,47 @@
+/* Mobile-first. A mesma quebra é usada pelo menu em main.js. */
+@media (min-width: 40rem) {
+  .hero { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; }
+  .hero h1 { font-size: clamp(4rem, 10vw, 7.5rem); }
+  .hero-portrait { justify-self: end; }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .content-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+  .content-grid--equal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .case-row { grid-template-columns: 4rem minmax(0, 1fr); }
+  .academic-index { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+  .footer-main { flex-direction: row; justify-content: space-between; align-items: center; }
+  .fct-band { grid-template-columns: 1fr auto; align-items: center; }
+}
+@media (min-width: 64rem) {
+  .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .header-top { padding-block: 1.5rem; }
+  .header-location { display: block; }
+  .site-nav ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; padding-block: 0; }
+  .site-nav a { min-height: 3.4rem; padding: 0.625rem 0.4rem; border-radius: 0; position: relative; }
+  .site-nav a[aria-current="page"] { background: transparent; }
+  .site-nav a[aria-current="page"]::after { content: ""; height: 2px; background: currentColor; position: absolute; inset: auto 0 -1px; }
+  .hero { gap: 5rem; padding-block: 4.5rem 5rem; }
+  .hero-portrait { margin-right: 1rem; }
+  .hero-direction { margin-top: 1.75rem; }
+  .section { padding-block: var(--space-6); }
+  .project-card { padding: var(--space-4); }
+  .fct-band { padding: var(--space-5); }
+  .page-heading { padding-block: var(--space-5); }
+  .content-grid { gap: var(--space-6); }
+  .uc-list li { grid-template-columns: 7rem minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .button, .site-nav a { transition: background-color 140ms ease; }
+}
+@media (forced-colors: active) {
+  .brand-mark, .button { border: 1px solid ButtonText; }
+  .site-nav a[aria-current="page"] { text-decoration: underline; }
+}
+@media print {
+  .skip-link, .menu-toggle, .site-nav, .footer-links, .actions { display: none !important; }
+  body { background: #fff; color: #000; }
+  .container { width: 100%; }
+  .section, .hero, .page-heading { padding-block: 1rem; }
+  .site-footer { margin-top: 1rem; }
+  .project-card, .case-row, .content-slot { break-inside: avoid; }
+}
+

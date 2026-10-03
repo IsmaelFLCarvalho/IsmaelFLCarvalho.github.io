@@ -1,0 +1,19 @@
+.excel-case > .section { padding-block: var(--space-4); }
+.excel-case ol { margin-top: 1rem; padding-left: 1.4rem; }
+.excel-case li + li { margin-top: .5rem; }
+.excel-metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-block: 1.5rem; }
+.excel-metrics p { padding: 1.25rem; background: var(--color-soft); border-radius: var(--radius); }
+.excel-metrics strong { display: block; font-family: var(--font-display); font-size: clamp(1.65rem,3vw,2.5rem); color: var(--color-brand); }
+.excel-metrics span { display: block; font-size: .875rem; margin-top: .5rem; }
+.excel-evidence { margin-top: 1.5rem; align-items: start; }
+.excel-evidence figure { min-width: 0; }
+.excel-evidence img { display: block; width: 100%; height: auto; border: 1px solid var(--color-line); background: white; }
+.excel-evidence figcaption { margin-top: .65rem; font-size: .875rem; color: var(--color-muted); }
+.excel-formulas { margin-top: 2rem; border: 1px solid var(--color-line); border-radius: var(--radius); padding: 1.25rem; }
+.excel-formulas summary { cursor: pointer; font-weight: 600; min-height: 2.75rem; align-content: center; }
+.excel-formulas p { margin-block: 1rem; }
+.excel-formulas dt { margin-top: 1rem; font-weight: 600; }
+.excel-formulas dd { margin-left: 0; }
+.excel-formulas code { display: block; padding: .75rem; margin-block: .4rem; background: var(--color-soft); white-space: pre-wrap; overflow-wrap: anywhere; font-size: .875rem; }
+.source-name { overflow-wrap: anywhere; }
+@media (max-width: 48rem) { .excel-metrics { grid-template-columns: 1fr; } }

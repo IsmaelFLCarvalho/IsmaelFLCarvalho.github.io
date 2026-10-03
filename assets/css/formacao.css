@@ -1,0 +1,2 @@
+/* Permitir que os títulos se adaptem também com o texto ampliado. */
+.section-heading > * { min-width: 0; max-width: 100%; }

@@ -1,0 +1,13 @@
+/* P0.5: currículo v1.1; tokens e componentes do site preservados. */
+.cv-summary { align-items: start; }
+.cv-summary .text-link { margin-top: 1rem; }
+.cv-entry { margin-top: 1.75rem; max-width: 75ch; }
+.cv-entry + .cv-entry { padding-top: 1.25rem; border-top: 1px solid var(--color-line); }
+.cv-entry h3 { font-weight: 600; }
+.cv-entry .small { margin-top: 0.35rem; }
+.cv-list { padding-left: 1.25rem; margin-top: 1.5rem; max-width: 75ch; }
+.cv-list li + li { margin-top: 1rem; }
+.cv-list li p { margin-top: 0.3rem; }
+.cv-download { margin-top: 1.25rem; }
+.cv-contact a { overflow-wrap: anywhere; }
+@media print { .cv-entry { break-inside: avoid; } }

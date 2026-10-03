@@ -1,0 +1,26 @@
+/* P0.6 — extensão local da apresentação existente. */
+.academic-content > section > p { margin-top: 1rem; }
+.academic-content .eyebrow { color: var(--color-accent); }
+.academic-content .evidence-note { margin-top: 1.5rem; }
+.pra-tools { margin-block: 2rem 1rem; display: grid; gap: 1rem; align-items: end; }
+.pra-tools > div { min-width: 0; }
+.pra-tools label { display: block; margin-bottom: .5rem; font-weight: 600; font-size: .9375rem; }
+.pra-tools input, .pra-tools select { width: 100%; min-width: 0; min-height: 3.1rem; padding: .7rem; background: var(--color-white); color: var(--color-ink); border: 1px solid var(--color-muted); border-radius: var(--radius); font: inherit; }
+.pra-tools button { cursor: pointer; }
+.pra-entry { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem 2rem; padding-block: 2rem; border-bottom: 1px solid var(--color-line); scroll-margin-top: 2rem; }
+.pra-entry > * { min-width: 0; }
+.academic-content .section-heading > * { min-width: 0; max-width: 100%; }
+.pra-code { display: flex; flex-direction: column; gap: .35rem; }
+.pra-body h3 { font-family: var(--font-display); font-size: 1.55rem; }
+.pra-body p { margin-top: .7rem; }
+.pra-body .actions { margin-top: 1rem; }
+.pra-body > .text-link { margin-top: .8rem; }
+.pra-entry[hidden], .pra-tools[hidden], #pra-empty[hidden] { display: none; }
+#pra-count { margin-block: 1.25rem .25rem; }
+#pra-empty { padding-block: 2rem; }
+@media (min-width: 48rem) {
+  .pra-tools { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) auto; }
+  .pra-entry { grid-template-columns: minmax(8rem, 1fr) minmax(0, 4fr); }
+  .academic-evidence { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media print { .pra-tools, #pra-count { display: none; } .pra-entry[hidden] { display: grid; } }

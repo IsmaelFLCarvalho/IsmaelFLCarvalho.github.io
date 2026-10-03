@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+  --color-paper: #f7f7f2;
+  --color-white: #ffffff;
+  --color-ink: #1f3532;
+  --color-muted: #55615c;
+  --color-brand: #234d43;
+  --color-brand-hover: #16382f;
+  --color-soft: #e9eee7;
+  --color-line: #ced5cd;
+  --color-accent: #754b3e;
+  --color-focus: #965123;
+  --font-body: "Segoe UI", Arial, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --text-small: 0.875rem;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4.5rem;
+  --space-7: 6rem;
+  --radius: 0.375rem;
+  --site-width: 75rem;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+

@@ -1,0 +1,30 @@
+/* Case 02: estilos locais, sem alterar os componentes partilhados. */
+.copo-heading h1 { max-width: 23ch; font-size: clamp(2.6rem, 6vw, 4.8rem); }
+.copo-heading .copo-lead { color: var(--color-ink); max-width: 70ch; }
+.copo-heading .copo-context { max-width: 70ch; font-size: 1rem; }
+.copo-case { padding-top: var(--space-4); }
+.copo-stages { display: grid; gap: 1rem; list-style: none; padding: 0; }
+.copo-stages li { min-width: 0; padding: 1.5rem; background: var(--color-soft); border-radius: var(--radius); }
+.copo-stages .eyebrow { color: var(--color-muted); }
+.copo-stages strong { display: block; font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; margin-block: .65rem; line-height: 1.2; }
+.copo-stages p { color: var(--color-muted); font-size: .9375rem; }
+.copo-section { margin-top: var(--space-5); }
+.copo-responsibilities { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+.copo-responsibilities div { min-width: 0; padding-left: 1rem; border-left: 2px solid var(--color-line); }
+.copo-responsibilities dt { font-weight: 600; }
+.copo-responsibilities dd { margin: .5rem 0 0; color: var(--color-muted); }
+.copo-list, .copo-learning { padding-left: 1.4rem; margin-top: 1rem; color: var(--color-muted); }
+.copo-list li + li { margin-top: .75rem; }
+.copo-learning { max-width: 78ch; }
+.copo-learning li { padding-left: .25rem; }
+.copo-learning li + li { margin-top: 1rem; }
+.copo-learning strong { color: var(--color-ink); }
+.copo-reflection { background: var(--color-soft); padding: clamp(1.25rem, 4vw, 2.5rem); border-radius: var(--radius); }
+.copo-reflection h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-top: .75rem; }
+.copo-reflection p + p, .copo-reflection h2 + p { margin-top: 1rem; }
+.copo-reflection p:not(.eyebrow) { color: var(--color-muted); max-width: 76ch; }
+.copo-sources p { max-width: 82ch; }
+.copo-next { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--color-line); }
+.copo-next .actions { margin-top: 1rem; justify-content: space-between; }
+@media (min-width: 48rem) { .copo-stages, .copo-responsibilities { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media print { .copo-stages { grid-template-columns: repeat(3, minmax(0, 1fr)); } .copo-section { margin-top: 1.5rem; } }
