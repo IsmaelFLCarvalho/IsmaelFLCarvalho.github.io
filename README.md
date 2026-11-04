@@ -3,7 +3,7 @@
 Website 1.0: https://ismaelflcarvalho.github.io/
 
 Site estático em HTML, CSS e JavaScript, com três cases, percurso, formação,
-15 reflexões públicas do PRA por UC e CV público v1.2.
+19 reflexões públicas do PRA por UC e CV público v1.2.
 
 ## Publicação
 
